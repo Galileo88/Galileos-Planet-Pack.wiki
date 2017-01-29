@@ -1,4 +1,4 @@
-# Welcome to the Galilean Planets baasic wiki! 
+# Welcome to the Galilean Planets basic wiki! 
 
 [Galileo's Planet Pack](https://github.com/Galileo88/Galileos-Planet-Pack/releases)  (version 1.1 released) is a solar system mod for Kerbal Space Program. Unlike other planet packs which promise new planets to explore in addition to the stock ones, a fraction of which even rearrange the stock planets, this one entirely removes them and replaces the homeworld Kerbin with [[Gael]]. This star system contains 27 celestial bodies to explore.
 
