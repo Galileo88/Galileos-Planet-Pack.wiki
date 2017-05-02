@@ -7,14 +7,14 @@ As of version 1.1 and by overcoming most if not all of the previous technical li
   
 Compared to the real life Sun:
 > * 0.87x luminosity  
-* 0.96x solar mass  
-* 1.02x solar radii  
+> * 0.96x solar mass  
+> * 1.02x solar radii  
   
 Compared to in-game stock Sun:
 > * 0.87x luminosity  
-* 1.08x solar masses  
-* 0.27x solar radii  
-* 14.7x surface gravity (reference amount is 1.747g).
+> * 1.08x solar masses  
+> * 0.27x solar radii  
+> * 14.7x surface gravity (reference amount is 1.747g).
 
 ## Resources
 Ciro currently possesses a very large exospheric band of Karbonite and of Karborundum. It is just one of four places where Karboundum can be obtained but according to tradition, that resource is by far the most abundant here.
