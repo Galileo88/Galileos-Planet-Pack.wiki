@@ -9,19 +9,19 @@ The Sun in-game has been replaced by [[Ciro]], a G6 main sequence star with the 
   
 Compared to the real life Sun:
 > * 0.87x luminosity  
-* 0.96x solar mass  
-* 1.02x solar radii  
+> * 0.96x solar mass  
+> * 1.02x solar radii  
   
 Compared to in-game stock Sun:
 > * 0.87x luminosity  
-* 1.08x solar masses  
-* 0.27x solar radii  
-* 14.7x surface gravity (reference amount is 1.747g).
+> * 1.08x solar masses  
+> * 0.27x solar radii  
+> * 14.7x surface gravity (reference amount is 1.747g).
 
 ## System Navigation
 Star system map, Elite: Dangerous style.
-![Star system map](https://raw.githubusercontent.com/JadeOfMaar/galileanplanets/master/Dossier/Dossier%20-%20System.jpg)
-[View](https://raw.githubusercontent.com/JadeOfMaar/galileanplanets/master/Dossier/Dossier%20-%20System.jpg)
+![Star system map](https://github.com/JadeOfMaar/galileanplanets/raw/dev/Dossier/Dossier%20-%20System_Binary.jpg)
+[View](https://github.com/JadeOfMaar/galileanplanets/raw/dev/Dossier/Dossier%20-%20System_Binary.jpg)
 
 ***
 
@@ -52,6 +52,7 @@ Star system map, Elite: Dangerous style.
 * [[Hox]]
  * [[Argo]]
 * [[Leto]]
+* [[Grannus]]
   
 ***
 Planets and moons at proper scale.  
