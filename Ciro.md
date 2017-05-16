@@ -19,4 +19,5 @@ Compared to in-game stock Sun:
 > * 14.7x surface gravity (reference amount is 1.747g).
 
 ## Resources
-Ciro currently possesses a very large exospheric band of Karborundum. It is just one of five places where Karboundum can be obtained but according to tradition, that resource is by the most abundant here.
+> "Legend has it that a band of resources exists in space somewhere near the star, but most reputable scientists dismiss these stories out of hand."  
+> -- The Norcal Planner
