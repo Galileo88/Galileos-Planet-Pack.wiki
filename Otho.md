@@ -1,5 +1,5 @@
-![Otho](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Otho.jpg)
-[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Otho.jpg)
+![Otho](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/Dossier%20-%20Otho.jpg)
+[View Directly](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/Dossier%20-%20Otho.jpg)
   
 The first of the gas giants and only slightly farther away, Otho effectively stands in for the stock planet Jool. It is worth noting that none of the gas giants here meet Jool's mass or its radius of 6,000km but they all do surpass it in density and, therefore, still have higher surface gravity. With roughly half the influence radius there isn't much room for a full complement of 5 moons. Otho's apoapsis and periapsis differ from Jool's by only roughly 4 million km or 4Gm.
   
