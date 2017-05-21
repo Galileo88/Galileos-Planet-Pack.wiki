@@ -1,5 +1,5 @@
-![Grannus](https://raw.githubusercontent.com/JadeOfMaar/galileanplanets/master/Dossier/Dossier%20-%20Grannus.jpg)
-[View](https://raw.githubusercontent.com/JadeOfMaar/galileanplanets/master/Dossier/Dossier%20-%20Grannus.jpg)
+![Grannus](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/Dossier%20-%20Grannus.jpg)
+[View](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/Dossier%20-%20Grannus.jpg)
 
 Grannus is an M2 type and red dwarf star. It was introduced in v1.2.0 of Galileo's Planet Pack and warranted the creation of the GPP Career Saver patch to prevent the usual game-breaking effects of adding or removing a celestial in the middle of a playthrough. 
 
