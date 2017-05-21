@@ -1,5 +1,5 @@
-![Gael](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gael.jpg)
-[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gael.jpg)
+![Gael](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/Dossier%20-%20Gael.jpg)
+[View Directly](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/Dossier%20-%20Gael.jpg)
 
 The starter/home planet. In physical characteristics for an otherwise stock game (that is: no mods except this planet pack and its bundles and dependencies), Gael is exact in every way to Kerbin to avoid hampering or crippling the designs of every craft made to operate on and enter orbit around Kerbin. In visual and other physical characteristics, however, there are many differences. Some are very subtle, some are very bold.
 
