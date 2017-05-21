@@ -1,5 +1,5 @@
-![Nero](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Nero.jpg)
-[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Nero.jpg)
+![Nero](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/Dossier%20-%20Nero.jpg)
+[View Directly](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/Dossier%20-%20Nero.jpg)
 
 Nero stands above the other planets not only as the largest of them all, but also as one of the two founding planets and home of the most interesting moon, [[Hadrian]] ...or moons: [[Narisse]], [[Muse]] and [[Minona]] included, to visit in Galileo's Planet Pack. Nero's orbit is slightly larger than that of Urlum from the Outer Planets mod and its sphere of influence has at least 4x the radius of Jool's, making room for several additional moons if they were to possibly happen.  
   
