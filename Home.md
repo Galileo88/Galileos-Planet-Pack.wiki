@@ -20,8 +20,8 @@ Ciro compared to in-game stock Sun:
 
 ## System Navigation
 Star system map, Elite: Dangerous style.
-![Star system map](https://github.com/JadeOfMaar/galileanplanets/raw/dev/Dossier/Dossier%20-%20System_Binary.jpg)
-[View](https://github.com/JadeOfMaar/galileanplanets/raw/dev/Dossier/Dossier%20-%20System_Binary.jpg)
+![Star system map](https://github.com/JadeOfMaar/sandbox/raw/master/GPP/Dossier/Dossier%20-%20System_Binary.jpg)
+[View](https://github.com/JadeOfMaar/sandbox/raw/master/GPP/Dossier/Dossier%20-%20System_Binary.jpg)
 
 ***
 
@@ -60,5 +60,5 @@ Jool is still bigger than the giants here but these are more dense, and therefor
 ![Scaled planets](http://i.imgur.com/PfztEKP.jpg)
 [View](http://i.imgur.com/PfztEKP.jpg)
 ***
-![delta-V map](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/GPP_dVmap.png)
-[View](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/GPP_dVmap.png)
+![delta-V map](https://github.com/JadeOfMaar/sandbox/raw/master/GPP/Dossier/Dossier/GPP_dVmap.png)
+[View](https://github.com/JadeOfMaar/sandbox/raw/master/GPP/Dossier/GPP_dVmap.png)
