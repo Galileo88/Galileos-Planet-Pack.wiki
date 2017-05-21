@@ -60,5 +60,5 @@ Jool is still bigger than the giants here but these are more dense, and therefor
 ![Scaled planets](http://i.imgur.com/PfztEKP.jpg)
 [View](http://i.imgur.com/PfztEKP.jpg)
 ***
-![delta-V map](https://github.com/JadeOfMaar/sandbox/raw/master/GPP/Dossier/Dossier/GPP_dVmap.png)
-[View](https://github.com/JadeOfMaar/sandbox/raw/master/GPP/Dossier/GPP_dVmap.png)
+![delta-V map](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/GPP_dVmap.png)
+[View](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/GPP_dVmap.png)
