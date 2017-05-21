@@ -1,5 +1,5 @@
-![Gratian](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gratian.jpg)
-[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gratian.jpg)
+![Gratian](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/Dossier%20-%20Gratian.jpg)
+[View Directly](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/Dossier%20-%20Gratian.jpg)
 
 Between the three desert worlds: [[Niven]], itself and the moon [[Augustus]], Gratian is the most massive of them, but not the hottest of them. With nearly [[Gael]]'s radius, gravity and 50km high atmosphere Gratian actually presents itself as a "Dry Laythe." Its atmosphere is among those that are richest with Karbonite and Argon, allowing aerodynamic vessels to aerobrake and refuel, and probes to be fueled in-situ.
   
