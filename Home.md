@@ -1,11 +1,11 @@
 # Welcome to the Galilean Planets basic wiki! 
 
-[Galileo's Planet Pack](https://github.com/Galileo88/Galileos-Planet-Pack/releases)  (version 1.2 released) is a solar system mod for Kerbal Space Program. Unlike other planet packs which promise new planets to explore in addition to the stock ones, a fraction of which even rearrange the stock planets, this one entirely removes them and replaces the homeworld Kerbin with [[Gael]]. This star system contains 2 stars and 27 planets/moons to explore.
+[Galileo's Planet Pack](https://github.com/Galileo88/Galileos-Planet-Pack/releases)  (version 1.5.3 released) is a star system mod for Kerbal Space Program. Unlike other planet packs which promise new planets to explore in addition to the stock ones, a fraction of which even rearrange the stock planets, this one entirely removes them and replaces the homeworld Kerbin with [[Gael]]. This star system contains 2 stars and 29 planets/moons to explore.
 
 Its outermost planet [[Leto]] has a semi-major axis 6.02 times as great as the stock star system's outermost planet Eeloo. The orbits of the stock planets Duna, Dres and Jool trail close behind (or within) those of [[Tellumo]], [[Gratian]] and [[Otho]] respectively while Eeloo falls between Otho and [[Gauss]].
 
 ## Ciro
-The Sun in-game has been replaced by [[Ciro]], a G6 main sequence star with the temperature of 5,524K, effectively labeling this system the Ciro System. with Ciro is a lonely M2 class star named [[Grannus]]. Together, the Ciro system is a binary, but this system is not implemented or presented as such. 
+The Sun in-game has been replaced by [[Ciro]], a G6 main sequence star with the temperature of 5,524K, effectively labeling this system the Ciro System. Along with Ciro is a lonely M2 class star named [[Grannus]]. Together, the Ciro system is a binary, but this system is not truly implemented as such. 
   
 Ciro compared to the real life Sun:
 > * 0.87x luminosity  
@@ -49,6 +49,8 @@ Star system map, Elite: Dangerous style.
   * [[Narisse]]
   * [[Muse]]
   * [[Minona]]
+  * [[Agrippina]]
+  * [[Julia]]
 * [[Hox]]
   * [[Argo]]
 * [[Leto]]
@@ -57,8 +59,8 @@ Star system map, Elite: Dangerous style.
 ***
 Planets and moons at proper scale.  
 Jool is still bigger than the giants here but these are more dense, and therefore, have more gravity.
-![Scaled planets](http://i.imgur.com/PfztEKP.jpg)
-[View](http://i.imgur.com/PfztEKP.jpg)
+![Scaled planets](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/GPP_bodyscale.jpg)
+[View](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/GPP_bodyscale.jpg)
 ***
 ![delta-V map](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/GPP_dVmap.png)
 [View](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/GPP_dVmap.png)
