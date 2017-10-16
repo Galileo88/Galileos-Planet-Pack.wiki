@@ -1,5 +1,5 @@
-![Niven](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Niven.jpg)
-[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Niven.jpg)
+![Niven](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/Dossier%20-%20Niven.jpg)
+[View Directly](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/Dossier%20-%20Niven.jpg)
 
 This planet is Venutian in nature, however, its radius, atmosphere pressure and gravity are far from immense as players may expect at planet Eve. Although not directly menacing in any way, its atmosphere makes for a great hurdle to overcome. due to the high ambient temperatures, its air becomes incredibly thin, grounding any craft that lacks great wing area or high horizontal speed at a given point in time.  
   
