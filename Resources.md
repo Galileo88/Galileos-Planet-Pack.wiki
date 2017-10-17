@@ -4,7 +4,7 @@ Galileo's Planet Pack adds a 3rd dimension ;) to kerbal Space Program. It places
 
 There are special presets for several CRP-supported resources:
 * Every resource involved in USI Modular Kolonization System;
-* Some KSP Interstellar Extended resources: **LqdHelium, LqdHydrogen, Antimatter**;
+* Some resources for Far future Technologies: **LqdHelium3, LqdHydrogen, Antimatter**;
 * **ArgonGas** and **(Stock) XenonGas** for Near Future Technologies (the NFT suite);
 * **Nitrogen, Oxygen, Carbon Dioxide, Ammonia, Methane** for Kerbalism;
 * **Karbonite, Karborundum** for USI. Among the galilean planets players will find karbonite in very high, very useful amounts and as versatile as Ore and IntakeAir;
