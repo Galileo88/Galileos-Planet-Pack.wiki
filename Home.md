@@ -1,6 +1,6 @@
 # Welcome to the Galilean Planets basic wiki! 
 
-[Galileo's Planet Pack](https://github.com/Galileo88/Galileos-Planet-Pack/releases)  (version 1.5.3 released) is a star system mod for Kerbal Space Program. Unlike other planet packs which promise new planets to explore in addition to the stock ones, a fraction of which even rearrange the stock planets, this one entirely removes them and replaces the homeworld Kerbin with [[Gael]]. This star system contains 2 stars and 29 planets/moons to explore.
+[Galileo's Planet Pack](https://github.com/Galileo88/Galileos-Planet-Pack/releases)  (version 1.6.0.1 released) is a star system mod for Kerbal Space Program. Unlike other planet packs which promise new planets to explore in addition to the stock ones, a fraction of which even rearrange the stock planets, this one entirely removes them and replaces the homeworld Kerbin with [[Gael]]. This star system contains 2 stars and 29 planets/moons to explore.
 
 Its outermost planet [[Leto]] has a semi-major axis 6.02 times as great as the stock star system's outermost planet Eeloo. The orbits of the stock planets Duna, Dres and Jool trail close behind (or within) those of [[Tellumo]], [[Gratian]] and [[Otho]] respectively while Eeloo falls between Otho and [[Gauss]].
 
@@ -62,5 +62,13 @@ Jool is still bigger than the giants here but these are more dense, and therefor
 ![Scaled planets](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/GPP_bodyscale.jpg)
 [View](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/GPP_bodyscale.jpg)
 ***
-![delta-V map](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/GPP_dVmap.png)
-[View](https://raw.githubusercontent.com/JadeOfMaar/sandbox/master/GPP/Dossier/GPP_dVmap.png)
+![delta-V map](https://raw.githubusercontent.com/Galileo88/Galileos-Planet-Pack/master/GPP_dVmap.png)
+[View](https://raw.githubusercontent.com/Galileo88/Galileos-Planet-Pack/master/GPP_dVmap.png)
+
+## Releases Table
+An appendix for the releases of Galileo's Planet Pack and its separate download for GPP_Textures
+* Textures v4.1 - GPP 1.6.1
+* Textures v4 - GPP 1.6.0, 1.6.0.1
+* Textures v3 - GPP 1.5.x
+* Textures v2 - GPP 1.4.x
+* Textures v1 - GPP 1.2.3
