@@ -67,7 +67,8 @@ Jool is still bigger than the giants here but these are more dense, and therefor
 
 ## Releases Table
 An appendix for the releases of Galileo's Planet Pack and its separate download for GPP_Textures
-* Textures v4.1 - GPP 1.6.1
+* Textures v4.2 - GPP 1.6.3
+* Textures v4.1 - GPP 1.6.1 - 1.6.2.2
 * Textures v4 - GPP 1.6.0, 1.6.0.1
 * Textures v3 - GPP 1.5.x
 * Textures v2 - GPP 1.4.x
